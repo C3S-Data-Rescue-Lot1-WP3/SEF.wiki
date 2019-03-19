@@ -1,4 +1,4 @@
-Standard CEF metadata entries
+Standard metadata entries
 =============================
 
 The metadata line is deliberately flexible - it's OK to use it for anything, as required. But we should standardise, where possible, on common entries.
