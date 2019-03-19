@@ -7,9 +7,9 @@ The metadata line is deliberately flexible - it's OK to use it for anything, as 
 |--------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | orig         | =any     | Original observation value with units (e.g. '33F, or 29.78in')                                                                                            |
 | orig.date    | =any     | Original observation date, when different from the date provided in the Year, Month, Day columns (e.g. '23 September 1902')                               |
-| orig.time    | =any     | Original observation time (e.g. 14:00LST)                                                                                                                 |
-| PTC          | =[Y,N,?] | Only for pressure: have the observations been corrected for temperature [Yes, No, Unknown]                                                                |
-| PGC          | =[Y,N,?] | Only for pressure: have the observations been corrected for gravity [Yes, No, Unknown]                                                                    |
+| orig.time    | =any     | Original observation time (e.g. 14:30LST, 'noon')                                                                                                                 |
+| PTC          | =[Y,N,?] | Only for pressure: have the observations been corrected for temperature? [Yes, No, Unknown]                                                                |
+| PGC          | =[Y,N,?] | Only for pressure: have the observations been corrected for gravity? [Yes, No, Unknown]                                                                    |
 | Alias        | =any     | Alternative station name                                                                                                                                  |
 | Data policy  | =any     | Data licence, see [here](https://github.com/glamod/common_data_model/blob/master/tables/data_policy_licence.dat) for some examples (e.g. 'WMO essential') |
-| Calendar     | =any     | To be used if a calendar different than the Gregorian is used, in particular for monthly data (e.g. 'Julian')       
+| Calendar     | =any     | To be used if a calendar different from the Gregorian is used, in particular for monthly data (e.g. 'Julian')       
