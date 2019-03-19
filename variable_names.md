@@ -11,6 +11,7 @@ If possible, one should use the abbreviations defined in the C3S Data Rescue Gui
 | rr           | accumulated precipitation                    |
 | rrt          | precipitation type (liquid, snow, hail, fog) |
 | nr           | number of rainy days                         |
+| fs           | fresh snow                                   |
 | sd           | snow depth                                   |
 | sw           | snow water equivalent                        |
 | atb          | temperature of the barometer                 |
