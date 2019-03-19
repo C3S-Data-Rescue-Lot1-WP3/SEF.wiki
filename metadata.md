@@ -15,4 +15,4 @@ The metadata line is deliberately flexible - it's OK to use it for anything, as 
 | Data policy  | =any     | Data licence, see [here](https://github.com/glamod/common_data_model/blob/master/tables/data_policy_licence.dat) for some examples (e.g. 'WMO essential') |
 | Calendar     | =any     | To be used if a calendar different from the Gregorian is adopted, in particular for monthly data (e.g. 'Julian')      
 
-Capitalized abbreviations can be used in the header (in that case they apply to all observations provided in the SEF file). 
+Capitalized abbreviations can be used in the header (in that case they apply to all observations provided in the SEF file, unless differently specified in the Meta column). 
