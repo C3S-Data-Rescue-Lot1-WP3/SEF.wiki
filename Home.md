@@ -35,21 +35,22 @@ SEF files look like this:
 SEF	0.2.1
 ID	Rosario_Santa_Fe
 Name	Rosario de Santa Fe
+Source	C3S_SouthAmerica
 Lat	-32.945
 Lon	-60.333
 Alt	36
-Source	C3S_SouthAmerica
-Repo	
-Var	p
+Link	https://data-rescue.copernicus-climate.eu/lso/1086330
+Vbl	p
+Stat	point
 Units	Pa
-Meta	PTC=T,PGC=T
-Year	Month	Day	HHMM	TimeF	Value	Meta
-1886	3	18	1217	0	100514	Orig=758.2mm,atb=24.8C
-1886	3	18	2217	0	99850	Orig=753.3mm,atb=25.6C
-1886	3	19	1217	0	100628	Orig=758.6mm,atb=21.5C
-1886	3	19	2217	0	100543	Orig=758.1mm,atb=22.9C
-1886	3	20	1217	0	101000	Orig=761mm,atb=18.6C
-1886	3	20	2217	0	100862	Orig=760.5mm,atb=22.5
+Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0
+Year	Month	Day	Hour	Minute	Period	Value	Meta
+1886	3	18	12	17	0	100514	orig=758.2mm|atb=24.8C|orig.time=8am
+1886	3	18	22	17	0	99850	orig=753.3mm|atb=25.6C|orig.time=6pm
+1886	3	19	12	17	0	100628	orig=758.6mm|atb=21.5C|orig.time=8am
+1886	3	19	22	17	0	100543	orig=758.1mm|atb=22.9C|orig.time=6pm
+1886	3	20	12	17	0	101000	orig=761mm|atb=18.6C|orig.time=8am
+1886	3	20	22	17	0	100862	orig=760.5mm|atb=22.5C|orig.time=6pm
 ```
 
 One SEF file contains observations of one variable from one station. It is a text file encoded as [UTF8](https://en.wikipedia.org/wiki/UTF-8). It is a [tab-separated values](https://en.wikipedia.org/wiki/Tab-separated_values) file and should have a ``.tsv`` extension. This means it can be easily viewed and edited in any text editor or spreadsheet program (though care should be taken to preserve the tab structure and text encoding).
