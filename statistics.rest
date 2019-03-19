@@ -9,13 +9,15 @@ The observation statistic describes how the value reported is calculated from th
 Statistic                      Description      
 =====================          ============
 point                          The data values are representative of points in time (instantaneous). 
-maximum                        The data values are the maximum value of the variable over the `time range<time_period_codes>`.
-minimum                        The data values are the minimum value of the variable over the `time range<time_period_codes>`.
-mean                           The data values are the mean of the variable over the `time range<time_period_codes>`.
-median                         The data values are the median of the variable over the `time range<time_period_codes>`.
-mid_range                      The data values are the mean of the maximum and the minimum of the variable over the `time range<time_period_codes>`.
-mode                           The data values are the mode (most common value) of the variable over the `time range<time_period_codes>`.
-sum                            The data values are the sum of the variable over the `time range<time_period_codes>`.
-variance                       The data values are the variance of the variable over the `time range<time_period_codes>`.
-standard_deviation             The data values are the standard deviation of the variable over the `time range<time_period_codes>`.
+maximum                        The data values are the maximum value of the variable over the time range.
+minimum                        The data values are the minimum value of the variable over the time range.
+mean                           The data values are the mean of the variable over the time range.
+median                         The data values are the median of the variable over the time range.
+mid_range                      The data values are the mean of the maximum and the minimum of the variable over the time range.
+mode                           The data values are the mode (most common value) of the variable over the time range.
+sum                            The data values are the sum of the variable over the time range.
+variance                       The data values are the variance of the variable over the time range.
+standard_deviation             The data values are the standard deviation of the variable over the time range.
 =====================          ============ 
+
+See also the [observation time periods codes table](time_period_codes).
