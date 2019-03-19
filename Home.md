@@ -32,7 +32,7 @@ The file format
 SEF files look like this:
 
 ```
-SEF	0.2.1
+SEF	0.2.0
 ID	Rosario_Santa_Fe
 Name	Rosario de Santa Fe
 Source	C3S_SouthAmerica
@@ -59,7 +59,7 @@ One SEF file contains observations of one variable from one station. It is a tex
 
 The first 10 lines of the file are a series of headers, each given as a ``name``::``value`` pair separated by a tab. They must be in the order given. Missing values can be given as ``NA`` or left blank. The SEF version number must be present.
 
-* ``SEF``: The first three characters in the file must be ``SEF``. The associated value is the [semantic version](https://semver.org/) of the format used. This enables software to recognise the format and read the rest of the file correctly. At the moment, only version 0.2.1 is in use.
+* ``SEF``: The first three characters in the file must be ``SEF``. The associated value is the [semantic version](https://semver.org/) of the format used. This enables software to recognise the format and read the rest of the file correctly. At the moment, only version 0.2.0 is in use.
 
 * ``ID``: [WIGOS](http://www.wmo.int/pages/prog/www/wigos/index_en.html) compatible station identifier. "The local identifier may be up to 16 characters long. It must not contain blanks [...]. The local identifier may contain only lower-case or upper-case Latin letters, numbers or the characters: - (dash), _ (underscore) or . (full stop)." ([Source](https://library.wmo.int/opac/doc_num.php?explnum_id=4007)). This is the *machine readable* name of the station.
 
