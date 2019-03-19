@@ -20,4 +20,4 @@ variance                       The data values are the variance of the variable 
 standard_deviation             The data values are the standard deviation of the variable over the time range.
 =====================          ============ 
 
-See also the [observation time periods codes table](time_period_codes).
+See also the `observation time periods codes table <time_period_codes>`_.
