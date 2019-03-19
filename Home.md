@@ -57,7 +57,7 @@ One SEF file contains observations of one variable from one station. It is a tex
 
 ### Header
 
-The first 10 lines of the file are a series of headers, each given as a ``name``::``value`` pair separated by a tab. They must be in the order given. Missing values can be given as ``NA`` or left blank. The SEF version number must be present.
+The first 12 lines of the file are a series of headers, each given as a ``name``::``value`` pair separated by a tab. They must be in the order given. Missing values can be given as ``NA`` or left blank. The SEF version number must be present.
 
 * ``SEF``: The first three characters in the file must be ``SEF``. The associated value is the [semantic version](https://semver.org/) of the format used. This enables software to recognise the format and read the rest of the file correctly. At the moment, only version 0.2.0 is in use.
 
