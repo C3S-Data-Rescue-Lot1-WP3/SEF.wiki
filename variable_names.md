@@ -26,4 +26,4 @@ If possible, one should use the abbreviations defined in the C3S Data Rescue Gui
 | t_water      | water temperature                            |
 | ww           | present weather                              |
 | dd           | wind direction                               |
-| w            | wind speed (instrumental)                    |
+| w            | wind speed                                   |
