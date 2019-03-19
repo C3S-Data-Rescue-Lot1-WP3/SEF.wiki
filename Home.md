@@ -65,9 +65,9 @@ The first 12 lines of the file are a series of headers, each given as a ``name``
 
 * ``Name``: Station name - any string (except no tabs or carriage returns). This is the *human readable* name of the station.
 
-* ``Lat``: Latitude of the station (degrees north). 
+* ``Lat``: Latitude of the station (degrees north as decimal number). 
 
-* ``Lon``: Longitude of the station (degrees east). 
+* ``Lon``: Longitude of the station (degrees east as decimal number). 
 
 * ``Alt``: Altitude of the station (meters above sea-level). 
 
