@@ -42,15 +42,15 @@ Source	C3S_SouthAmerica
 Link	https://data-rescue.copernicus-climate.eu/lso/1086330
 Vbl	p
 Stat	point
-Units	Pa
+Units	hPa
 Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=C3S-QC v0.1
 Year	Month	Day	Hour	Minute	Period	Value	Meta
-1886	3	18	12	17	0	100514	orig=758.2mm|atb=24.8C|orig.time=8am
-1886	3	18	22	17	0	86694	orig=653.3mm|atb=25.6C|orig.time=6pm|qc=outlier
-1886	3	19	12	17	0	100628	orig=758.6mm|atb=21.5C|orig.time=8am
-1886	3	19	22	17	0	100543	orig=758.1mm|atb=22.9C|orig.time=6pm
-1886	3	20	12	17	0	101000	orig=761mm|atb=18.6C|orig.time=8am
-1886	3	20	22	17	0	100862	orig=760.5mm|atb=22.5C|orig.time=6pm
+1886	3	18	12	17	0	1005.14	orig=758.2mm|atb=24.8C|orig.time=8am
+1886	3	18	22	17	0	866.94	orig=653.3mm|atb=25.6C|orig.time=6pm|qc=outlier
+1886	3	19	12	17	0	1006.28	orig=758.6mm|atb=21.5C|orig.time=8am
+1886	3	19	22	17	0	1005.43	orig=758.1mm|atb=22.9C|orig.time=6pm
+1886	3	20	12	17	0	1010.00	orig=761mm|atb=18.6C|orig.time=8am
+1886	3	20	22	17	0	1008.62	orig=760.5mm|atb=22.5C|orig.time=6pm
 ```
 
 One SEF file contains observations of one variable from one station. It is a text file encoded as [UTF8](https://en.wikipedia.org/wiki/UTF-8). It is a [tab-separated values](https://en.wikipedia.org/wiki/Tab-separated_values) file and should have a ``.tsv`` extension. This means it can be easily viewed and edited in any text editor or spreadsheet program (though care should be taken to preserve the tab structure and text encoding).
