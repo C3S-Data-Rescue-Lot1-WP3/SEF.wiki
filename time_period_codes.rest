@@ -6,7 +6,7 @@ Observation time period codes
 =========  =======
 Code       Meaning
 =========  =======
-0          instantanious value
+0          instantaneous value
 p          since previous observation, but see below.
 <x>year    *x* calendar years. If *x* is omitted, it defaults to 1, so 'year' is 1 year, '1year' is 1 year, 10year is 10 years. *x* must be an integer.
 <x>month   *x* calendar months. If *x* is omitted, it defaults to 1, so 'month' is 1 month, '1month' is 1 month, 3month is 3 months. *x* must be an integer.
