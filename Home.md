@@ -43,10 +43,10 @@ Link	https://data-rescue.copernicus-climate.eu/lso/1086330
 Vbl	p
 Stat	point
 Units	Pa
-Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0
+Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=C3S-QC
 Year	Month	Day	Hour	Minute	Period	Value	Meta
 1886	3	18	12	17	0	100514	orig=758.2mm|atb=24.8C|orig.time=8am
-1886	3	18	22	17	0	99850	orig=753.3mm|atb=25.6C|orig.time=6pm
+1886	3	18	22	17	0	86694	orig=653.3mm|atb=25.6C|orig.time=6pm|qc=outlier
 1886	3	19	12	17	0	100628	orig=758.6mm|atb=21.5C|orig.time=8am
 1886	3	19	22	17	0	100543	orig=758.1mm|atb=22.9C|orig.time=6pm
 1886	3	20	12	17	0	101000	orig=761mm|atb=18.6C|orig.time=8am
