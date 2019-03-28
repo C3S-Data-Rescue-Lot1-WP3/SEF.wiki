@@ -119,4 +119,4 @@ In particular:
 
 Authors and acknowledgements
 ----------------------------
-This document is currently maintained by Yuri Brugnara (yuri.brugnara@giub.unibe.ch). The file format specification is the responsibility of the [Copernicus Data Rescue Service](https://data-rescue.copernicus-climate.eu).
+This document was created by Philip Brohan (UKMO) and is currently maintained by Yuri Brugnara (University of Bern; yuri.brugnara@giub.unibe.ch). The file format specification is the responsibility of the [Copernicus Data Rescue Service](https://data-rescue.copernicus-climate.eu).
