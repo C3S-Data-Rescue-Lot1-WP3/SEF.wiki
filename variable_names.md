@@ -1,6 +1,6 @@
 Standard variable names
 =======================
-If possible, one should use the abbreviations defined in the C3S Data Rescue Guidelines for Metadata Inventories (link to be added). The following table lists the abbreviations for the most commonly rescued variables:
+If possible, one should use the abbreviations defined in the [C3S Data Rescue Guidelines for Metadata Inventories](https://data-rescue.copernicus-climate.eu/sites/default/files/2019-01/C3S_DC3S311a_Lot1.2.1_201812_Guidelines_for_inventory_metadata_v1.pdf). The following table lists the abbreviations for the most commonly rescued variables:
 
 | Abbreviation | Description                                  |
 |--------------|----------------------------------------------|
