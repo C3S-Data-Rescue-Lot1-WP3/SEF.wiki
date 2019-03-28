@@ -1,4 +1,4 @@
-Standard CEF statistics
+Standard SEF statistics
 =======================
 
 The observation statistic describes how the value reported is calculated from the time-series of variable. The set of recommended values is taken from the `CF-NetCDF cell methods table <http://cfconventions.org/cf-conventions/v1.6.0/cf-conventions.html#appendix-cell-methods>`_.
