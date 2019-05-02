@@ -103,6 +103,10 @@ Lines 13 and onward in the file are a table of observations. Line 13 is a header
 
 * ``Meta``: Anything else. Pipe-separated (``|``) string of metadata entries. Each entry may be any string (except no tabs, commas, or carriage returns). There is a [standard list of meaningful entries](metadata), but other entries can be added as necessary. Metadata specified here only applies to this observation, and overrides any file-wide specification.
 
+### Examples
+
+Examples of SEF files, alongside the original digitisation spreadsheets, metadata, and conversion scripts, can be found [here](https://github.com/C3S-Data-Rescue-Lot1-WP3/Rescued-Data/tree/master/SouthAmerica). 
+
 R Package
 -----------------------------
 R functions are provided to facilitate reading and writing SEF files. You can install them from the R command line with:
