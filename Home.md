@@ -121,6 +121,10 @@ In particular:
 * ``read_meta`` reads one or more fields from the SEF header.
 * ``write_sef`` transforms a R data frame into a SEF file.
 
+Python API
+-----------------------------
+Functions to manipulate SEF files are also available for Python [here](https://github.com/C3S-Data-Rescue-Lot1-WP3/SEF-Python).
+
 Authors and acknowledgements
 ----------------------------
 This document was created by Philip Brohan (UKMO) and is currently maintained by Yuri Brugnara (University of Bern; yuri.brugnara@giub.unibe.ch). The file format specification is the responsibility of the [Copernicus Data Rescue Service](https://data-rescue.copernicus-climate.eu).
