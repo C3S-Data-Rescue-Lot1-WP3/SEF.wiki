@@ -17,7 +17,7 @@ p          since previous observation, but see below.
 =========  =======
 
 
-``p`` is a convenience code to stop the user having to work out the period for each observation when this is not constant. It will cause problems, however, if the previous observation is missing from the file. To deal with this, ``p`` can be combined with another duration code giving the maximum expected duration between observations: so ``p1day`` means 'since previous observation, if previous observation was <= 1 day ago; if the previous observation in the file was more than 1 day ago (with some tolerance to account for differences in sunrise/sunset times of two consecutive days), assume an observation is missing. 
+``p`` is a convenience code to stop the user having to work out the period for each observation when this is not constant. It will cause problems, however, if the previous observation is missing from the file. To deal with this, ``p`` can be combined with another duration code giving the maximum expected duration between observations: so ``p1day`` means 'since previous observation, if previous observation was <= 1 day ago'; if the previous observation in the file was more than 1 day ago (with some tolerance to account for differences in sunrise/sunset times of two consecutive days), assume an observation is missing. 
 
 If the time period code ``p`` is used at any point in a SEF file, the observations in that file must be in time order, starting with the earliest.
 
