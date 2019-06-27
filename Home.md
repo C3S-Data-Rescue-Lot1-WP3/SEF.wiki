@@ -61,7 +61,7 @@ The first 12 lines of the file are a series of headers, each given as a ``name``
 
 * ``SEF``: The first three characters in the file must be ``SEF``. The associated value is the [semantic version](https://semver.org/) of the format used. This enables software to recognise the format and read the rest of the file correctly. At the moment, only version 0.2.0 is in use.
 
-* ``ID``: [WIGOS](http://www.wmo.int/pages/prog/www/wigos/index_en.html) compatible station identifier. "The local identifier may be up to 16 characters long. It must not contain blanks [...]. The local identifier may contain only lower-case or upper-case Latin letters, numbers or the characters: - (dash), _ (underscore) or . (full stop)." ([Source](https://library.wmo.int/opac/doc_num.php?explnum_id=4007)). This is the *machine readable* name of the station.
+* ``ID``: [WIGOS](http://www.wmo.int/pages/prog/www/wigos/index_en.html) compatible station identifier. "The local identifier may be up to 16 characters long. It must not contain blanks [...]. The local identifier may contain only lower-case or upper-case Latin letters, numbers or the characters: - (dash), _ (underscore) or . (full stop)." This is the *machine readable* name of the station.
 
 * ``Name``: Station name - any string (except no tabs or carriage returns). This is the *human readable* name of the station.
 
@@ -101,7 +101,7 @@ Lines 13 and onward in the file are a table of observations. Line 13 is a header
 
 * ``Value``: The observation value.
 
-* ``Meta``: Anything else. Pipe-separated (``|``) string of metadata entries. Each entry may be any string (except no tabs, commas, or carriage returns). There is a [standard list of meaningful entries](metadata), but other entries can be added as necessary. Metadata specified here only applies to this observation, and overrides any file-wide specification.
+* ``Meta``: Anything else. Pipe-separated (``|``) string of metadata entries. Each entry may be any string (except no tabs, pipes, or carriage returns). There is a [standard list of meaningful entries](metadata), but other entries can be added as necessary. Metadata specified here only applies to this observation, and overrides any file-wide specification.
 
 ### Examples
 
