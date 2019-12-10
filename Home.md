@@ -107,6 +107,11 @@ Lines 13 and onward in the file are a table of observations. Line 13 is a header
 
 Examples of SEF files, alongside the original digitisation spreadsheets, metadata, and conversion scripts, can be found [here](https://github.com/C3S-Data-Rescue-Lot1-WP3/Rescued-Data/tree/master/SouthAmerica). 
 
+### Station relocations and homogenised data
+_**When a station is relocated and gets new coordinates, a new SEF file should be created.**_
+
+_**Even though the SEF was principally designed for raw data, it is also possible to use it for homogenised data. Specific [metadata entries](metadata) have been pre-defined for that. In the case of homogenised data, a single SEF file is sufficient. The coordinates indicated in the header must be those of the location with respect to which the data have been adjusted (usually the most recent location).**_
+
 R Package
 -----------------------------
 R functions are provided to facilitate reading and writing SEF files. You can install them from the R command line with:
