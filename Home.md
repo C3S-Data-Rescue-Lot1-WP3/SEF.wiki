@@ -46,7 +46,7 @@ Units	hPa
 Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=dataresqc v1.0.0
 Year	Month	Day	Hour	Minute	Period	Value	Meta
 1886	3	18	12	17	0	1005.14	orig=758.2mm|atb=24.8C|orig.time=8am
-1886	3	18	22	17	0	866.94	orig=653.3mm|atb=25.6C|orig.time=6pm|qc=outlier
+1886	3	18	22	17	0	866.94	orig=653.3mm|atb=25.6C|orig.time=6pm|qc=climatic_outliers
 1886	3	19	12	17	0	1006.28	orig=758.6mm|atb=21.5C|orig.time=8am
 1886	3	19	22	17	0	1005.43	orig=758.1mm|atb=22.9C|orig.time=6pm
 1886	3	20	12	17	0	1010.00	orig=761mm|atb=18.6C|orig.time=8am
@@ -79,7 +79,7 @@ The first 12 lines of the file are a series of headers, each given as a ``name``
 
 * ``Stat``: What statistic (mean, max, min, ...) is reported from the variable. There is a [recommended list](statistics) of standard statistics. Use this if possible.
 
-* ``Units``: Units in which the variable value is given (e.g. 'hPa', 'Pa', 'K', 'm/s'). Where possible, this should be compliant with [UDUNITS-2](https://www.unidata.ucar.edu/software/udunits/).
+* ``Units``: Units in which the variable value is given in the file (e.g. 'hPa', 'Pa', 'K', 'm/s'). Where possible, this should be compliant with [UDUNITS-2](https://www.unidata.ucar.edu/software/udunits/). The units in which the values were originally measured can be given in the ``Meta`` column (see Data table section).
 
 * ``Meta``: Anything else. Pipe-separated (``|``) string of metadata entries. Each entry may be any string (except no tabs, pipes, or carriage returns). There is a [standard list of meaningful entries](metadata), but other entries can be added as necessary. Metadata specified here is assumed to apply to all observations in this file, unless overwritten by the observation-specific metadata entry.
 
