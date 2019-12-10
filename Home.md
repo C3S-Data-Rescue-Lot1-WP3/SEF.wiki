@@ -89,9 +89,9 @@ Lines 13 and onward in the file are a table of observations. Line 13 is a header
 
 * ``Year``: Year in which the observation was made (UTC). An integer.
 
-* ``Month``: Month in which the observation was made (UTC). An integer (1-12). _**For annual data, it is recommended to leave this column empty (or ``NA``).**_
+* ``Month``: Month in which the observation was made (UTC). An integer (1-12). _**For annual data, it is recommended to leave this column empty (or ``NA``) when referring to calendar years.**_
 
-* ``Day``: Day of month in which the observation was made (UTC). An integer (1-31). _**For monthly, seasonal, or annual data, it is recommended to leave this column empty (or ``NA``).**_
+* ``Day``: Day of month in which the observation was made (UTC). An integer (1-31). _**For monthly, seasonal, or annual data, it is recommended to leave this column empty (or ``NA``) when referring to calendar months or years.**_
 
 * ``Hour``: Hour at which the observation was made (UTC). _**An integer (0-24). The use of 24 is recommended for daily values calculated from midnight to midnight (UTC). This is to avoid ambiguities in the date.**_
 
