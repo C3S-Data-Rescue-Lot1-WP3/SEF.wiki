@@ -1,7 +1,7 @@
 The Station Exchange Format (SEF)
 =================================
 
-**WARNING:** This format is still under active development. Incompatible changes are likely.
+_**10-Dec-2019: The SEF has been updated to v1.0.0. This version is fully compatible with the previous one (v0.2.0); however, a few changes have been made in the usage guidelines. These changes are highlighted in bold italic in the following text.**_
 
 This is a file format specification and [R package](https://github.com/C3S-Data-Rescue-Lot1-WP3/SEF/) for newly-digitised historical weather observations. It has been produced to support the work of the [Copernicus Data Rescue Service](https://data-rescue.copernicus-climate.eu) in particular to allow people rescuing observations to present them for widespread use in a simple but standard format.
 
@@ -32,7 +32,7 @@ The file format
 SEF files look like this:
 
 ```
-SEF	0.2.0
+SEF	1.0.0
 ID	Rosario_Santa_Fe
 Name	Rosario de Santa Fe
 Lat	-32.945
@@ -43,7 +43,7 @@ Link	https://data-rescue.copernicus-climate.eu/lso/1086330
 Vbl	p
 Stat	point
 Units	hPa
-Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=C3S-QC v0.1
+Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=dataresqc v1.0.0
 Year	Month	Day	Hour	Minute	Period	Value	Meta
 1886	3	18	12	17	0	1005.14	orig=758.2mm|atb=24.8C|orig.time=8am
 1886	3	18	22	17	0	866.94	orig=653.3mm|atb=25.6C|orig.time=6pm|qc=outlier
@@ -59,9 +59,9 @@ One SEF file contains observations of one variable from one station. It is a tex
 
 The first 12 lines of the file are a series of headers, each given as a ``name``::``value`` pair separated by a tab. They must be in the order given. Missing values can be given as ``NA`` or left blank. The SEF version number must be present.
 
-* ``SEF``: The first three characters in the file must be ``SEF``. The associated value is the [semantic version](https://semver.org/) of the format used. This enables software to recognise the format and read the rest of the file correctly. At the moment, only version 0.2.0 is in use.
+* ``SEF``: The first three characters in the file must be ``SEF``. The associated value is the [semantic version](https://semver.org/) of the format used. This enables software to recognise the format and read the rest of the file correctly. _**At the moment, version 1.0.0 is in use.**_
 
-* ``ID``: [WIGOS](http://www.wmo.int/pages/prog/www/wigos/index_en.html) compatible station identifier. "The local identifier may be up to 16 characters long. It must not contain blanks [...]. The local identifier may contain only lower-case or upper-case Latin letters, numbers or the characters: - (dash), _ (underscore) or . (full stop)." This is the *machine readable* name of the station.
+* ``ID``: This is the *machine readable* name of the station. It may contain only lower-case or upper-case Latin letters, numbers or the characters: - (dash), _ (underscore) or . (full stop). It must not contain blanks. _**There is no length limit.**_ 
 
 * ``Name``: Station name - any string (except no tabs or carriage returns). This is the *human readable* name of the station.
 
@@ -89,17 +89,17 @@ Lines 13 and onward in the file are a table of observations. Line 13 is a header
 
 * ``Year``: Year in which the observation was made (UTC). An integer.
 
-* ``Month``: Month in which the observation was made (UTC). An integer (1-12).
+* ``Month``: Month in which the observation was made (UTC). An integer (1-12). _**For annual data, it is recommended to leave this column empty (or ``NA``).**_
 
-* ``Day``: Day of month in which the observation was made (UTC). An integer (1-31). 
+* ``Day``: Day of month in which the observation was made (UTC). An integer (1-31). _**For monthly, seasonal, or annual data, it is recommended to leave this column empty (or ``NA``).**_
 
-* ``Hour``: Hour at which the observation was made (UTC). An integer (0-23)
+* ``Hour``: Hour at which the observation was made (UTC). _**An integer (0-24). The use of 24 is recommended for daily values calculated from midnight to midnight (UTC). This is to avoid ambiguities in the date.**_
 
-* ``Minute``: Minute at which the observation was made (UTC). An integer (0-59)
+* ``Minute``: Minute at which the observation was made (UTC). An integer (0-59).
 
 * ``Period``: Time period of observation (instantaneous, sum over previous 24 hours, ...). There is a [table of meaningful codes](time_period_codes).
 
-* ``Value``: The observation value.
+* ``Value``: The observation value. _**It is recommended to round the value to a meaningful number of decimal places.**_
 
 * ``Meta``: Anything else. Pipe-separated (``|``) string of metadata entries. Each entry may be any string (except no tabs, pipes, or carriage returns). There is a [standard list of meaningful entries](metadata), but other entries can be added as necessary. Metadata specified here only applies to this observation, and overrides any file-wide specification.
 
@@ -120,6 +120,7 @@ In particular:
 * ``read_sef`` reads a SEF file into a R data frame.
 * ``read_meta`` reads one or more fields from the SEF header.
 * ``write_sef`` transforms a R data frame into a SEF file.
+_*** ``check_sef`` verify the compliance of a SEF file to these guidelines.**_
 
 Python API
 -----------------------------
