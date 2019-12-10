@@ -21,7 +21,7 @@ The metadata line is deliberately flexible - it's OK to use it for anything, as 
 | Adjusted     | =Y       | Have the data been adjusted/homogenized? |
 | Correction   | =any     | Correction applied by the data provider (e.g. '+3.2hPa') |
 | Reference    | =any     | Relevant reference or link, for example to a paper describing the homogenization |
-| Obs.times    | =any     | Fixed observation times (e.g. 'sunrise/2pm/sunset'), can be given also for daily or monthly averages |
+| Obs.times    | =any     | Fixed observation times (e.g. 'sunrise,2pm,sunset'), can be given also for daily or monthly averages |
 | Note         | =any     | Anything else
 
 Capitalized abbreviations in this table can be used in the header (in that case they apply to all observations provided in the SEF file, except where the same entries appear in the Meta column). Note that metadata entries are not case sensitive (i.e. 'ATB' is equal to 'atb').
