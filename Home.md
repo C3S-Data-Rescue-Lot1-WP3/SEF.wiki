@@ -120,7 +120,7 @@ In particular:
 * ``read_sef`` reads a SEF file into a R data frame.
 * ``read_meta`` reads one or more fields from the SEF header.
 * ``write_sef`` transforms a R data frame into a SEF file.
-_*** ``check_sef`` verify the compliance of a SEF file to these guidelines.**_
+* ``check_sef`` verify the compliance of a SEF file to these guidelines.
 
 Python API
 -----------------------------
