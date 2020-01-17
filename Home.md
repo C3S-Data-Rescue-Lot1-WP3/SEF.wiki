@@ -107,6 +107,8 @@ Lines 13 and onward in the file are a table of observations. Line 13 is a header
 
 Examples of SEF files, alongside the original digitisation spreadsheets, metadata, and conversion scripts, can be found [here](https://github.com/C3S-Data-Rescue-Lot1-WP3/Rescued-Data). 
 
+There is also a [tutorial](https://c3s-data-rescue-lot1-wp3.github.io/SEF/) on how to create a SEF file starting from an Excel sheet.
+
 ### Station relocations and homogenised data
 _**When a station is relocated and gets new coordinates, a new SEF file should be created.**_
 
