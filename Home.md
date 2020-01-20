@@ -122,12 +122,20 @@ R functions are provided to facilitate reading and writing SEF files. You can in
 devtools::install_github("C3S-Data-Rescue-Lot1-WP3/SEF")
 ```
 
+and load them with:
+
+```
+library(SEF)
+```
+
 In particular:
 
 * ``read_sef`` reads a SEF file into a R data frame.
 * ``read_meta`` reads one or more fields from the SEF header.
 * ``write_sef`` transforms a R data frame into a SEF file.
 * ``check_sef`` verify the compliance of a SEF file to these guidelines.
+
+The same functions are also available in the quality control package [dataresqc](https://github.com/c3s-data-rescue-service/dataresqc/wiki).
 
 Python API
 -----------------------------
