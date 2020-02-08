@@ -6,7 +6,7 @@ The metadata line is deliberately flexible - it's OK to use it for anything, as 
 | Abbreviation | Value    | Description                                                                                                                                               |
 |--------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | orig         | =any     | Original observation value with units (e.g. '33F', '29.78in')                                                                                            |
-| orig.date    | =any     | Original observation date, when different from the date provided in the Year, Month, Day columns (e.g. '23 September 1902')                               |
+| orig.date    | =any     | Original observation date, when different from the date provided in the Year, Month, Day columns (e.g. '1902-09-23')                               |
 | orig.time    | =any     | Original observation time (e.g. '14:30', 'noon')     |                                                                                                         
 | qc           | =any     | Any meaningful flag description/code from the quality control (e.g. the name of a test failed by the observation). If more than one, they should be separated by semicolons |
 | ATB          | =any     | Only for pressure: original temperature of the barometer with units (e.g. '55F') |
