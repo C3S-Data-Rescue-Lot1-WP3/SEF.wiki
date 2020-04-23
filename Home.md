@@ -1,7 +1,7 @@
 The Station Exchange Format (SEF)
 =================================
 
-This is a file format specification and [R package](https://github.com/C3S-Data-Rescue-Lot1-WP3/SEF/) for newly-digitised historical weather observations. It has been produced to support the work of the [Copernicus Data Rescue Service](https://data-rescue.copernicus-climate.eu) in particular to allow people rescuing observations to present them for widespread use in a simple but standard format.
+This is a file format specification for newly-digitised historical weather observations. It has been produced to support the work of the [Copernicus Data Rescue Service](https://data-rescue.copernicus-climate.eu) in particular to allow people rescuing observations to present them for widespread use in a simple but standard format.
 
 This format is for land observations from fixed stations. Marine observations, and moving observing platforms, should use the [IMMA](https://icoads.noaa.gov/e-doc/imma/) format instead.
 
