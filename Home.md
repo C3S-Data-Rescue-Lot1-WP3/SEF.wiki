@@ -69,7 +69,7 @@ The first 12 lines of the file are a series of headers, each given as a ``name``
 
 * ``Source``: Source identifier. This is for making collections of SEF files and identifies a group of files from the same source. It will be set by the collector.  Any string (except no tabs or carriage returns).
 
-* ``Link``: Where to find additional metadata (a [web address](https://en.wikipedia.org/wiki/URL)). SEF users are strongly recommended to add their metadata to the [C3S DRS metadata registry](https://data-rescue.copernicus-climate.eu/registry) and then link to the appropriate page in that service.
+* ``Link``: Where to find additional metadata (a [web address](https://en.wikipedia.org/wiki/URL)). SEF users are strongly recommended to add their metadata to the [C3S DRS metadata registry](https://datarescue.climate.copernicus.eu/inventories) and then link to the appropriate page in that service.
 
 * ``Vbl``: Name of the variable included in the file. There is a [recommended list](variable_names) of standard variable names. Use this if possible.
 
